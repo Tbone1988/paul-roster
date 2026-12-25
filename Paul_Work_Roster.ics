@@ -21,6 +21,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20261225T150000
 DTEND;TZID=Australia/Brisbane:20261225T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20261226@roster.local
@@ -29,6 +30,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20261226T230000
 DTEND;TZID=Australia/Brisbane:20261227T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20261227@roster.local
@@ -37,6 +39,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20261227T230000
 DTEND;TZID=Australia/Brisbane:20261228T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20261230@roster.local
@@ -45,6 +48,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20261230T070000
 DTEND;TZID=Australia/Brisbane:20261230T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20261231@roster.local
@@ -53,6 +57,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20261231T070000
 DTEND;TZID=Australia/Brisbane:20261231T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270101@roster.local
@@ -61,6 +66,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270101T230000
 DTEND;TZID=Australia/Brisbane:20270102T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270102@roster.local
@@ -69,6 +75,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270102T230000
 DTEND;TZID=Australia/Brisbane:20270103T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270103@roster.local
@@ -77,6 +84,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270103T230000
 DTEND;TZID=Australia/Brisbane:20270104T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270108@roster.local
@@ -85,6 +93,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270108T150000
 DTEND;TZID=Australia/Brisbane:20270108T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270109@roster.local
@@ -93,6 +102,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270109T150000
 DTEND;TZID=Australia/Brisbane:20270109T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270110@roster.local
@@ -101,6 +111,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270110T150000
 DTEND;TZID=Australia/Brisbane:20270110T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270118@roster.local
@@ -109,6 +120,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270118T150000
 DTEND;TZID=Australia/Brisbane:20270118T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270119@roster.local
@@ -117,6 +129,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270119T150000
 DTEND;TZID=Australia/Brisbane:20270119T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270120@roster.local
@@ -125,6 +138,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270120T230000
 DTEND;TZID=Australia/Brisbane:20270121T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270121@roster.local
@@ -133,6 +147,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270121T230000
 DTEND;TZID=Australia/Brisbane:20270122T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270125@roster.local
@@ -141,6 +156,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270125T070000
 DTEND;TZID=Australia/Brisbane:20270125T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270127@roster.local
@@ -149,6 +165,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270127T150000
 DTEND;TZID=Australia/Brisbane:20270127T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270128@roster.local
@@ -157,6 +174,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270128T150000
 DTEND;TZID=Australia/Brisbane:20270128T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270129@roster.local
@@ -165,6 +183,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270129T150000
 DTEND;TZID=Australia/Brisbane:20270129T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270201@roster.local
@@ -173,6 +192,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270201T080000
 DTEND;TZID=Australia/Brisbane:20270201T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270202@roster.local
@@ -181,6 +201,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270202T080000
 DTEND;TZID=Australia/Brisbane:20270202T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270203@roster.local
@@ -189,6 +210,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270203T080000
 DTEND;TZID=Australia/Brisbane:20270203T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270204@roster.local
@@ -197,6 +219,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270204T080000
 DTEND;TZID=Australia/Brisbane:20270204T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270205@roster.local
@@ -205,6 +228,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270205T080000
 DTEND;TZID=Australia/Brisbane:20270205T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270209@roster.local
@@ -213,6 +237,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270209T070000
 DTEND;TZID=Australia/Brisbane:20270209T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270210@roster.local
@@ -221,6 +246,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270210T070000
 DTEND;TZID=Australia/Brisbane:20270210T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270211@roster.local
@@ -229,6 +255,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270211T070000
 DTEND;TZID=Australia/Brisbane:20270211T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270212@roster.local
@@ -237,6 +264,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270212T230000
 DTEND;TZID=Australia/Brisbane:20270213T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270213@roster.local
@@ -245,6 +273,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270213T230000
 DTEND;TZID=Australia/Brisbane:20270214T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270214@roster.local
@@ -253,6 +282,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270214T230000
 DTEND;TZID=Australia/Brisbane:20270215T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270219@roster.local
@@ -261,6 +291,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270219T070000
 DTEND;TZID=Australia/Brisbane:20270219T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270220@roster.local
@@ -269,6 +300,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270220T150000
 DTEND;TZID=Australia/Brisbane:20270220T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270221@roster.local
@@ -277,6 +309,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270221T150000
 DTEND;TZID=Australia/Brisbane:20270221T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270222@roster.local
@@ -285,6 +318,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270222T230000
 DTEND;TZID=Australia/Brisbane:20270223T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270223@roster.local
@@ -293,6 +327,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270223T230000
 DTEND;TZID=Australia/Brisbane:20270224T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270227@roster.local
@@ -301,6 +336,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270227T070000
 DTEND;TZID=Australia/Brisbane:20270227T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270228@roster.local
@@ -309,6 +345,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270228T070000
 DTEND;TZID=Australia/Brisbane:20270228T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270301@roster.local
@@ -317,6 +354,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270301T150000
 DTEND;TZID=Australia/Brisbane:20270301T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270302@roster.local
@@ -325,6 +363,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270302T150000
 DTEND;TZID=Australia/Brisbane:20270302T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270303@roster.local
@@ -333,6 +372,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270303T230000
 DTEND;TZID=Australia/Brisbane:20270304T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270304@roster.local
@@ -341,6 +381,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270304T230000
 DTEND;TZID=Australia/Brisbane:20270305T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270308@roster.local
@@ -349,6 +390,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270308T070000
 DTEND;TZID=Australia/Brisbane:20270308T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270309@roster.local
@@ -357,6 +399,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270309T080000
 DTEND;TZID=Australia/Brisbane:20270309T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270310@roster.local
@@ -365,6 +408,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270310T150000
 DTEND;TZID=Australia/Brisbane:20270310T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270311@roster.local
@@ -373,6 +417,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270311T150000
 DTEND;TZID=Australia/Brisbane:20270311T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270312@roster.local
@@ -381,6 +426,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270312T150000
 DTEND;TZID=Australia/Brisbane:20270312T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270315@roster.local
@@ -389,6 +435,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270315T080000
 DTEND;TZID=Australia/Brisbane:20270315T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270316@roster.local
@@ -397,6 +444,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270316T080000
 DTEND;TZID=Australia/Brisbane:20270316T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270317@roster.local
@@ -405,6 +453,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270317T080000
 DTEND;TZID=Australia/Brisbane:20270317T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270318@roster.local
@@ -413,6 +462,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270318T080000
 DTEND;TZID=Australia/Brisbane:20270318T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270319@roster.local
@@ -421,6 +471,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270319T080000
 DTEND;TZID=Australia/Brisbane:20270319T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270323@roster.local
@@ -429,6 +480,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270323T070000
 DTEND;TZID=Australia/Brisbane:20270323T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270324@roster.local
@@ -437,6 +489,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270324T070000
 DTEND;TZID=Australia/Brisbane:20270324T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270325@roster.local
@@ -445,6 +498,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270325T070000
 DTEND;TZID=Australia/Brisbane:20270325T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270326@roster.local
@@ -453,6 +507,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270326T230000
 DTEND;TZID=Australia/Brisbane:20270327T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270327@roster.local
@@ -461,6 +516,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270327T230000
 DTEND;TZID=Australia/Brisbane:20270328T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270328@roster.local
@@ -469,6 +525,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270328T230000
 DTEND;TZID=Australia/Brisbane:20270329T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270402@roster.local
@@ -477,6 +534,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270402T070000
 DTEND;TZID=Australia/Brisbane:20270402T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270403@roster.local
@@ -485,6 +543,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270403T150000
 DTEND;TZID=Australia/Brisbane:20270403T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270404@roster.local
@@ -493,6 +552,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270404T150000
 DTEND;TZID=Australia/Brisbane:20270404T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270405@roster.local
@@ -501,6 +561,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270405T230000
 DTEND;TZID=Australia/Brisbane:20270406T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270406@roster.local
@@ -509,6 +570,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270406T230000
 DTEND;TZID=Australia/Brisbane:20270407T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270419@roster.local
@@ -517,6 +579,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270419T070000
 DTEND;TZID=Australia/Brisbane:20270419T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270420@roster.local
@@ -525,6 +588,7 @@ SUMMARY:Late Middle Shift
 DESCRIPTION:QGWN roster shift LM
 DTSTART;TZID=Australia/Brisbane:20270420T100000
 DTEND;TZID=Australia/Brisbane:20270420T184000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270421@roster.local
@@ -533,6 +597,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270421T150000
 DTEND;TZID=Australia/Brisbane:20270421T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270422@roster.local
@@ -541,6 +606,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270422T150000
 DTEND;TZID=Australia/Brisbane:20270422T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270423@roster.local
@@ -549,6 +615,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270423T150000
 DTEND;TZID=Australia/Brisbane:20270423T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270427@roster.local
@@ -557,6 +624,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270427T080000
 DTEND;TZID=Australia/Brisbane:20270427T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270428@roster.local
@@ -565,6 +633,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270428T080000
 DTEND;TZID=Australia/Brisbane:20270428T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270429@roster.local
@@ -573,6 +642,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270429T080000
 DTEND;TZID=Australia/Brisbane:20270429T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270430@roster.local
@@ -581,6 +651,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270430T080000
 DTEND;TZID=Australia/Brisbane:20270430T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270504@roster.local
@@ -589,6 +660,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270504T070000
 DTEND;TZID=Australia/Brisbane:20270504T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270505@roster.local
@@ -597,6 +669,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270505T070000
 DTEND;TZID=Australia/Brisbane:20270505T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270506@roster.local
@@ -605,6 +678,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270506T070000
 DTEND;TZID=Australia/Brisbane:20270506T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270507@roster.local
@@ -613,6 +687,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270507T230000
 DTEND;TZID=Australia/Brisbane:20270508T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270508@roster.local
@@ -621,6 +696,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270508T230000
 DTEND;TZID=Australia/Brisbane:20270509T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270509@roster.local
@@ -629,6 +705,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270509T230000
 DTEND;TZID=Australia/Brisbane:20270510T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270514@roster.local
@@ -637,6 +714,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270514T070000
 DTEND;TZID=Australia/Brisbane:20270514T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270515@roster.local
@@ -645,6 +723,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270515T150000
 DTEND;TZID=Australia/Brisbane:20270515T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270516@roster.local
@@ -653,6 +732,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270516T150000
 DTEND;TZID=Australia/Brisbane:20270516T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270522@roster.local
@@ -661,6 +741,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270522T070000
 DTEND;TZID=Australia/Brisbane:20270522T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270523@roster.local
@@ -669,6 +750,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270523T070000
 DTEND;TZID=Australia/Brisbane:20270523T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270524@roster.local
@@ -677,6 +759,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270524T150000
 DTEND;TZID=Australia/Brisbane:20270524T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270525@roster.local
@@ -685,6 +768,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270525T150000
 DTEND;TZID=Australia/Brisbane:20270525T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270526@roster.local
@@ -693,6 +777,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270526T230000
 DTEND;TZID=Australia/Brisbane:20270527T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270527@roster.local
@@ -701,6 +786,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270527T230000
 DTEND;TZID=Australia/Brisbane:20270528T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270531@roster.local
@@ -709,6 +795,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270531T070000
 DTEND;TZID=Australia/Brisbane:20270531T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270601@roster.local
@@ -717,6 +804,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270601T080000
 DTEND;TZID=Australia/Brisbane:20270601T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270602@roster.local
@@ -725,6 +813,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270602T150000
 DTEND;TZID=Australia/Brisbane:20270602T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270603@roster.local
@@ -733,6 +822,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270603T150000
 DTEND;TZID=Australia/Brisbane:20270603T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270604@roster.local
@@ -741,6 +831,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270604T150000
 DTEND;TZID=Australia/Brisbane:20270604T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270607@roster.local
@@ -749,6 +840,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270607T080000
 DTEND;TZID=Australia/Brisbane:20270607T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270608@roster.local
@@ -757,6 +849,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270608T080000
 DTEND;TZID=Australia/Brisbane:20270608T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270609@roster.local
@@ -765,6 +858,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270609T080000
 DTEND;TZID=Australia/Brisbane:20270609T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270610@roster.local
@@ -773,6 +867,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270610T080000
 DTEND;TZID=Australia/Brisbane:20270610T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270611@roster.local
@@ -781,6 +876,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270611T080000
 DTEND;TZID=Australia/Brisbane:20270611T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270615@roster.local
@@ -789,6 +885,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270615T070000
 DTEND;TZID=Australia/Brisbane:20270615T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270616@roster.local
@@ -797,6 +894,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270616T070000
 DTEND;TZID=Australia/Brisbane:20270616T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270617@roster.local
@@ -805,6 +903,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270617T070000
 DTEND;TZID=Australia/Brisbane:20270617T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270618@roster.local
@@ -813,6 +912,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270618T230000
 DTEND;TZID=Australia/Brisbane:20270619T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270619@roster.local
@@ -821,6 +921,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270619T230000
 DTEND;TZID=Australia/Brisbane:20270620T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270620@roster.local
@@ -829,6 +930,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270620T230000
 DTEND;TZID=Australia/Brisbane:20270621T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270625@roster.local
@@ -837,6 +939,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270625T070000
 DTEND;TZID=Australia/Brisbane:20270625T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270626@roster.local
@@ -845,6 +948,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270626T150000
 DTEND;TZID=Australia/Brisbane:20270626T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270627@roster.local
@@ -853,6 +957,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270627T150000
 DTEND;TZID=Australia/Brisbane:20270627T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270628@roster.local
@@ -861,6 +966,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270628T230000
 DTEND;TZID=Australia/Brisbane:20270629T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270629@roster.local
@@ -869,6 +975,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270629T230000
 DTEND;TZID=Australia/Brisbane:20270630T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270703@roster.local
@@ -877,6 +984,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270703T070000
 DTEND;TZID=Australia/Brisbane:20270703T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270704@roster.local
@@ -885,6 +993,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270704T070000
 DTEND;TZID=Australia/Brisbane:20270704T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270705@roster.local
@@ -893,6 +1002,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270705T150000
 DTEND;TZID=Australia/Brisbane:20270705T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270706@roster.local
@@ -901,6 +1011,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270706T150000
 DTEND;TZID=Australia/Brisbane:20270706T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270707@roster.local
@@ -909,6 +1020,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270707T230000
 DTEND;TZID=Australia/Brisbane:20270708T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270714@roster.local
@@ -917,6 +1029,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270714T150000
 DTEND;TZID=Australia/Brisbane:20270714T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270715@roster.local
@@ -925,6 +1038,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270715T150000
 DTEND;TZID=Australia/Brisbane:20270715T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270716@roster.local
@@ -933,6 +1047,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270716T150000
 DTEND;TZID=Australia/Brisbane:20270716T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270719@roster.local
@@ -941,6 +1056,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270719T080000
 DTEND;TZID=Australia/Brisbane:20270719T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270720@roster.local
@@ -949,6 +1065,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270720T080000
 DTEND;TZID=Australia/Brisbane:20270720T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270721@roster.local
@@ -957,6 +1074,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270721T080000
 DTEND;TZID=Australia/Brisbane:20270721T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270722@roster.local
@@ -965,6 +1083,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270722T080000
 DTEND;TZID=Australia/Brisbane:20270722T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270723@roster.local
@@ -973,6 +1092,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270723T080000
 DTEND;TZID=Australia/Brisbane:20270723T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270727@roster.local
@@ -981,6 +1101,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270727T070000
 DTEND;TZID=Australia/Brisbane:20270727T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270728@roster.local
@@ -989,6 +1110,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270728T070000
 DTEND;TZID=Australia/Brisbane:20270728T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270729@roster.local
@@ -997,6 +1119,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270729T070000
 DTEND;TZID=Australia/Brisbane:20270729T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270730@roster.local
@@ -1005,6 +1128,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270730T230000
 DTEND;TZID=Australia/Brisbane:20270731T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270731@roster.local
@@ -1013,6 +1137,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270731T230000
 DTEND;TZID=Australia/Brisbane:20270801T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270801@roster.local
@@ -1021,6 +1146,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270801T230000
 DTEND;TZID=Australia/Brisbane:20270802T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270806@roster.local
@@ -1029,6 +1155,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270806T070000
 DTEND;TZID=Australia/Brisbane:20270806T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270807@roster.local
@@ -1037,6 +1164,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270807T150000
 DTEND;TZID=Australia/Brisbane:20270807T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270808@roster.local
@@ -1045,6 +1173,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270808T150000
 DTEND;TZID=Australia/Brisbane:20270808T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270809@roster.local
@@ -1053,6 +1182,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270809T230000
 DTEND;TZID=Australia/Brisbane:20270810T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270810@roster.local
@@ -1061,6 +1191,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270810T230000
 DTEND;TZID=Australia/Brisbane:20270811T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270814@roster.local
@@ -1069,6 +1200,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270814T070000
 DTEND;TZID=Australia/Brisbane:20270814T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270815@roster.local
@@ -1077,6 +1209,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270815T070000
 DTEND;TZID=Australia/Brisbane:20270815T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270816@roster.local
@@ -1085,6 +1218,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270816T150000
 DTEND;TZID=Australia/Brisbane:20270816T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270817@roster.local
@@ -1093,6 +1227,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270817T150000
 DTEND;TZID=Australia/Brisbane:20270817T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270818@roster.local
@@ -1101,6 +1236,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270818T230000
 DTEND;TZID=Australia/Brisbane:20270819T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270819@roster.local
@@ -1109,6 +1245,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270819T230000
 DTEND;TZID=Australia/Brisbane:20270820T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270823@roster.local
@@ -1117,6 +1254,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270823T070000
 DTEND;TZID=Australia/Brisbane:20270823T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270824@roster.local
@@ -1125,6 +1263,7 @@ SUMMARY:Late Middle Shift
 DESCRIPTION:QGWN roster shift LM
 DTSTART;TZID=Australia/Brisbane:20270824T100000
 DTEND;TZID=Australia/Brisbane:20270824T184000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270825@roster.local
@@ -1133,6 +1272,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270825T150000
 DTEND;TZID=Australia/Brisbane:20270825T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270826@roster.local
@@ -1141,6 +1281,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270826T150000
 DTEND;TZID=Australia/Brisbane:20270826T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270827@roster.local
@@ -1149,6 +1290,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270827T150000
 DTEND;TZID=Australia/Brisbane:20270827T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270830@roster.local
@@ -1157,6 +1299,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270830T080000
 DTEND;TZID=Australia/Brisbane:20270830T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270831@roster.local
@@ -1165,6 +1308,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270831T080000
 DTEND;TZID=Australia/Brisbane:20270831T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270901@roster.local
@@ -1173,6 +1317,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270901T080000
 DTEND;TZID=Australia/Brisbane:20270901T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270902@roster.local
@@ -1181,6 +1326,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270902T080000
 DTEND;TZID=Australia/Brisbane:20270902T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270903@roster.local
@@ -1189,6 +1335,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20270903T080000
 DTEND;TZID=Australia/Brisbane:20270903T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270907@roster.local
@@ -1197,6 +1344,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270907T070000
 DTEND;TZID=Australia/Brisbane:20270907T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270908@roster.local
@@ -1205,6 +1353,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270908T070000
 DTEND;TZID=Australia/Brisbane:20270908T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270909@roster.local
@@ -1213,6 +1362,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270909T070000
 DTEND;TZID=Australia/Brisbane:20270909T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270910@roster.local
@@ -1221,6 +1371,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270910T230000
 DTEND;TZID=Australia/Brisbane:20270911T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270911@roster.local
@@ -1229,6 +1380,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270911T230000
 DTEND;TZID=Australia/Brisbane:20270912T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270912@roster.local
@@ -1237,6 +1389,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270912T230000
 DTEND;TZID=Australia/Brisbane:20270913T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270917@roster.local
@@ -1245,6 +1398,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270917T070000
 DTEND;TZID=Australia/Brisbane:20270917T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270918@roster.local
@@ -1253,6 +1407,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270918T150000
 DTEND;TZID=Australia/Brisbane:20270918T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270919@roster.local
@@ -1261,6 +1416,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270919T150000
 DTEND;TZID=Australia/Brisbane:20270919T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270920@roster.local
@@ -1269,6 +1425,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270920T230000
 DTEND;TZID=Australia/Brisbane:20270921T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270921@roster.local
@@ -1277,6 +1434,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270921T230000
 DTEND;TZID=Australia/Brisbane:20270922T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270925@roster.local
@@ -1285,6 +1443,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270925T070000
 DTEND;TZID=Australia/Brisbane:20270925T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270926@roster.local
@@ -1293,6 +1452,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20270926T070000
 DTEND;TZID=Australia/Brisbane:20270926T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270927@roster.local
@@ -1301,6 +1461,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270927T150000
 DTEND;TZID=Australia/Brisbane:20270927T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270928@roster.local
@@ -1309,6 +1470,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20270928T150000
 DTEND;TZID=Australia/Brisbane:20270928T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270929@roster.local
@@ -1317,6 +1479,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270929T230000
 DTEND;TZID=Australia/Brisbane:20270930T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20270930@roster.local
@@ -1325,6 +1488,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20270930T230000
 DTEND;TZID=Australia/Brisbane:20271001T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271004@roster.local
@@ -1333,6 +1497,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271004T070000
 DTEND;TZID=Australia/Brisbane:20271004T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271005@roster.local
@@ -1341,6 +1506,7 @@ SUMMARY:Late Middle Shift
 DESCRIPTION:QGWN roster shift LM
 DTSTART;TZID=Australia/Brisbane:20271005T100000
 DTEND;TZID=Australia/Brisbane:20271005T184000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271006@roster.local
@@ -1349,6 +1515,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271006T150000
 DTEND;TZID=Australia/Brisbane:20271006T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271007@roster.local
@@ -1357,6 +1524,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271007T150000
 DTEND;TZID=Australia/Brisbane:20271007T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271008@roster.local
@@ -1365,6 +1533,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271008T150000
 DTEND;TZID=Australia/Brisbane:20271008T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271011@roster.local
@@ -1373,6 +1542,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20271011T080000
 DTEND;TZID=Australia/Brisbane:20271011T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271012@roster.local
@@ -1381,6 +1551,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20271012T080000
 DTEND;TZID=Australia/Brisbane:20271012T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271013@roster.local
@@ -1389,6 +1560,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20271013T080000
 DTEND;TZID=Australia/Brisbane:20271013T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271014@roster.local
@@ -1397,6 +1569,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20271014T080000
 DTEND;TZID=Australia/Brisbane:20271014T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271015@roster.local
@@ -1405,6 +1578,7 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20271015T080000
 DTEND;TZID=Australia/Brisbane:20271015T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271019@roster.local
@@ -1413,6 +1587,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271019T070000
 DTEND;TZID=Australia/Brisbane:20271019T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271020@roster.local
@@ -1421,6 +1596,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271020T070000
 DTEND;TZID=Australia/Brisbane:20271020T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271021@roster.local
@@ -1429,6 +1605,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271021T070000
 DTEND;TZID=Australia/Brisbane:20271021T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271022@roster.local
@@ -1437,6 +1614,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271022T230000
 DTEND;TZID=Australia/Brisbane:20271023T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271023@roster.local
@@ -1445,6 +1623,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271023T230000
 DTEND;TZID=Australia/Brisbane:20271024T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271024@roster.local
@@ -1453,6 +1632,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271024T230000
 DTEND;TZID=Australia/Brisbane:20271025T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271029@roster.local
@@ -1461,6 +1641,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271029T070000
 DTEND;TZID=Australia/Brisbane:20271029T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271030@roster.local
@@ -1469,6 +1650,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271030T150000
 DTEND;TZID=Australia/Brisbane:20271030T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271031@roster.local
@@ -1477,6 +1659,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271031T150000
 DTEND;TZID=Australia/Brisbane:20271031T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271101@roster.local
@@ -1485,6 +1668,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271101T230000
 DTEND;TZID=Australia/Brisbane:20271102T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271102@roster.local
@@ -1493,6 +1677,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271102T230000
 DTEND;TZID=Australia/Brisbane:20271103T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271106@roster.local
@@ -1501,6 +1686,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271106T070000
 DTEND;TZID=Australia/Brisbane:20271106T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271107@roster.local
@@ -1509,6 +1695,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271107T070000
 DTEND;TZID=Australia/Brisbane:20271107T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271108@roster.local
@@ -1517,6 +1704,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271108T150000
 DTEND;TZID=Australia/Brisbane:20271108T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271109@roster.local
@@ -1525,6 +1713,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271109T150000
 DTEND;TZID=Australia/Brisbane:20271109T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271110@roster.local
@@ -1533,6 +1722,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271110T230000
 DTEND;TZID=Australia/Brisbane:20271111T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271111@roster.local
@@ -1541,6 +1731,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271111T230000
 DTEND;TZID=Australia/Brisbane:20271112T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271115@roster.local
@@ -1549,6 +1740,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271115T070000
 DTEND;TZID=Australia/Brisbane:20271115T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271116@roster.local
@@ -1557,6 +1749,7 @@ SUMMARY:Late Middle Shift
 DESCRIPTION:QGWN roster shift LM
 DTSTART;TZID=Australia/Brisbane:20271116T100000
 DTEND;TZID=Australia/Brisbane:20271116T184000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271117@roster.local
@@ -1565,6 +1758,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271117T150000
 DTEND;TZID=Australia/Brisbane:20271117T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271118@roster.local
@@ -1573,6 +1767,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271118T150000
 DTEND;TZID=Australia/Brisbane:20271118T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271201@roster.local
@@ -1581,6 +1776,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271201T070000
 DTEND;TZID=Australia/Brisbane:20271201T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271202@roster.local
@@ -1589,6 +1785,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271202T070000
 DTEND;TZID=Australia/Brisbane:20271202T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271203@roster.local
@@ -1597,6 +1794,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271203T230000
 DTEND;TZID=Australia/Brisbane:20271204T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271204@roster.local
@@ -1605,6 +1803,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271204T230000
 DTEND;TZID=Australia/Brisbane:20271205T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271205@roster.local
@@ -1613,6 +1812,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271205T230000
 DTEND;TZID=Australia/Brisbane:20271206T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271210@roster.local
@@ -1621,6 +1821,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271210T070000
 DTEND;TZID=Australia/Brisbane:20271210T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271211@roster.local
@@ -1629,6 +1830,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271211T150000
 DTEND;TZID=Australia/Brisbane:20271211T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271212@roster.local
@@ -1637,6 +1839,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271212T150000
 DTEND;TZID=Australia/Brisbane:20271212T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271213@roster.local
@@ -1645,6 +1848,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271213T230000
 DTEND;TZID=Australia/Brisbane:20271214T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271214@roster.local
@@ -1653,6 +1857,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271214T230000
 DTEND;TZID=Australia/Brisbane:20271215T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271218@roster.local
@@ -1661,6 +1866,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271218T070000
 DTEND;TZID=Australia/Brisbane:20271218T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271219@roster.local
@@ -1669,6 +1875,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271219T070000
 DTEND;TZID=Australia/Brisbane:20271219T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271220@roster.local
@@ -1677,6 +1884,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271220T150000
 DTEND;TZID=Australia/Brisbane:20271220T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271221@roster.local
@@ -1685,6 +1893,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271221T150000
 DTEND;TZID=Australia/Brisbane:20271221T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271222@roster.local
@@ -1693,6 +1902,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271222T230000
 DTEND;TZID=Australia/Brisbane:20271223T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271223@roster.local
@@ -1701,6 +1911,7 @@ SUMMARY:Night Shift
 DESCRIPTION:QGWN roster shift N
 DTSTART;TZID=Australia/Brisbane:20271223T230000
 DTEND;TZID=Australia/Brisbane:20271224T071000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271227@roster.local
@@ -1709,6 +1920,7 @@ SUMMARY:Day Shift
 DESCRIPTION:QGWN roster shift D
 DTSTART;TZID=Australia/Brisbane:20271227T070000
 DTEND;TZID=Australia/Brisbane:20271227T154000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271229@roster.local
@@ -1717,6 +1929,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271229T150000
 DTEND;TZID=Australia/Brisbane:20271229T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271230@roster.local
@@ -1725,6 +1938,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271230T150000
 DTEND;TZID=Australia/Brisbane:20271230T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20271231@roster.local
@@ -1733,6 +1947,7 @@ SUMMARY:Afternoon Shift
 DESCRIPTION:QGWN roster shift A
 DTSTART;TZID=Australia/Brisbane:20271231T150000
 DTEND;TZID=Australia/Brisbane:20271231T231000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-qgwn-20280104@roster.local
@@ -1741,5 +1956,6 @@ SUMMARY:Middle Shift
 DESCRIPTION:QGWN roster shift M
 DTSTART;TZID=Australia/Brisbane:20280104T080000
 DTEND;TZID=Australia/Brisbane:20280104T164000
+LOCATION:881-991 Bribie Island Rd\, Ningi QLD 4511\, Australia
 END:VEVENT
 END:VCALENDAR
